@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this replication package, please cite the article below."
+type: software
+title: "Replication materials for Persistence Landscapes for Topological Analog Retrieval in Market Risk Forecasting"
+authors:
+  - family-names: "Güzel"
+    given-names: "İsmail"
+    orcid: "https://orcid.org/0000-0002-5888-7025"
+repository-code: "https://github.com/ismailguzel/tda-analog-risk"
+url: "https://github.com/ismailguzel/tda-analog-risk"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Güzel"
+      given-names: "İsmail"
+      orcid: "https://orcid.org/0000-0002-5888-7025"
+  title: "Persistence Landscapes for Topological Analog Retrieval in Market Risk Forecasting"
+  journal: "Computational Economics"
+  year: 2026
+  month: 12
+  date-published: "2026-12-01"
+  doi: "10.1007/s10614-026-11508-3"
+  url: "https://doi.org/10.1007/s10614-026-11508-3"

@@ -1,6 +1,36 @@
 # Persistence Landscapes for Topological Analog Retrieval in Market Risk Forecasting
 
-**Ismail Guzel**
+**İsmail Güzel**
+
+Replication materials for the article published online in *Computational
+Economics* on **December 1, 2026**:
+
+**Güzel, İ. (2026). Persistence Landscapes for Topological Analog Retrieval in
+Market Risk Forecasting. Computational Economics.**
+[https://doi.org/10.1007/s10614-026-11508-3](https://doi.org/10.1007/s10614-026-11508-3)
+
+The published article is the version of record. This repository provides the
+analysis code, frozen processed data, model configurations, numerical results,
+and figure sources; manuscript drafts and journal correspondence are maintained
+separately.
+
+## Citation
+
+Please cite the article when using these materials. Machine-readable citation
+metadata are provided in [`CITATION.cff`](CITATION.cff).
+
+```bibtex
+@article{Guzel2026TopologicalAnalogRetrieval,
+  author  = {G{\"u}zel, {\.{I}}smail},
+  title   = {Persistence Landscapes for Topological Analog Retrieval in Market Risk Forecasting},
+  journal = {Computational Economics},
+  year    = {2026},
+  doi     = {10.1007/s10614-026-11508-3},
+  url     = {https://doi.org/10.1007/s10614-026-11508-3}
+}
+```
+
+## Overview
 
 This repository contains Python code, a frozen market-data panel, analysis
 outputs, and figure-generation scripts for studying topological analog
